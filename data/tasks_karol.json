@@ -1,6 +1,96 @@
 {
   "tasks": [
     {
+      "id": "wdwmbdz00a",
+      "custom_id": null,
+      "name": "[tutoria] @ebac",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdz00a",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "mentoria"
+      ],
+      "due_date": "1796022000000",
+      "date_updated": "1795876984333",
+      "date_closed": null,
+      "list": "mentorias"
+    },
+    {
+      "id": "wdwmbdz007",
+      "custom_id": null,
+      "name": "padronizar a apresentação institucional",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdz007",
+      "priority": "high",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "documentação"
+      ],
+      "due_date": "1796194800000",
+      "date_updated": "1795876531556",
+      "date_closed": null,
+      "list": "tarefas"
+    },
+    {
+      "id": "wdwmbdz006",
+      "custom_id": null,
+      "name": "organização do evento da @ebac",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdz006",
+      "priority": "urgent",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "documentação"
+      ],
+      "due_date": "1796022000000",
+      "date_updated": "1795876445947",
+      "date_closed": null,
+      "list": "tarefas"
+    },
+    {
+      "id": "wdwmbdz004",
+      "custom_id": null,
+      "name": "[material da aula de ozônio] @samuel thobias",
+      "status": "em progresso",
+      "url": "https://app.clickup.com/t/wdwmbdz004",
+      "priority": "urgent",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "documentação"
+      ],
+      "due_date": "1796022000000",
+      "date_updated": "1795876052642",
+      "date_closed": null,
+      "list": "samuel thobias"
+    },
+    {
+      "id": "wdwmbdz003",
+      "custom_id": null,
+      "name": "[automação com o kommo] @samuel thobias",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdz003",
+      "priority": "normal",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "estratégia"
+      ],
+      "due_date": "1796194800000",
+      "date_updated": "1795875995579",
+      "date_closed": null,
+      "list": "samuel thobias"
+    },
+    {
       "id": "wdwmbdyzng",
       "custom_id": null,
       "name": "[moderação do instagram] @ksdy sousa",
@@ -68,27 +158,9 @@
         "comercial"
       ],
       "due_date": "1796022000000",
-      "date_updated": "1795835681607",
+      "date_updated": "1795873825142",
       "date_closed": null,
       "list": "tarefas"
-    },
-    {
-      "id": "wdwmbdyuzh",
-      "custom_id": null,
-      "name": "[tutoria] @ebac",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdyuzh",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "mentoria"
-      ],
-      "due_date": "1795762800000",
-      "date_updated": "1795724337435",
-      "date_closed": null,
-      "list": "mentorias"
     },
     {
       "id": "wdwmbdyrg0",
@@ -119,8 +191,8 @@
         "Karol"
       ],
       "tags": [],
-      "due_date": "1795762800000",
-      "date_updated": "1795782754247",
+      "due_date": "1796022000000",
+      "date_updated": "1795876557927",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -137,8 +209,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1795555371140",
+      "due_date": "1796367600000",
+      "date_updated": "1795876409784",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -185,15 +257,15 @@
       "name": "[growth e branding] @studio 19.62",
       "status": "qualificação",
       "url": "https://app.clickup.com/t/wdwmbdyb33",
-      "priority": "normal",
+      "priority": "urgent",
       "assignees": [
         "Karol"
       ],
       "tags": [
         "comercial"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1795740623857",
+      "due_date": "1796022000000",
+      "date_updated": "1795876681070",
       "date_closed": null,
       "list": "crm"
     },
@@ -228,8 +300,8 @@
       "tags": [
         "organização"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1795699767930",
+      "due_date": "1796022000000",
+      "date_updated": "1795877007722",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -298,8 +370,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1795699716903",
+      "due_date": "1796108400000",
+      "date_updated": "1795876940093",
       "date_closed": null,
       "list": "laface concept"
     },
@@ -316,8 +388,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794620291435",
+      "due_date": "1796281200000",
+      "date_updated": "1795876911868",
       "date_closed": null,
       "list": "ksdy sousa"
     },
@@ -325,7 +397,7 @@
       "id": "wdwmbdwucm",
       "custom_id": null,
       "name": "[criação de peças gráficas] @murilo tudéia",
-      "status": "backlog",
+      "status": "em progresso",
       "url": "https://app.clickup.com/t/wdwmbdwucm",
       "priority": "normal",
       "assignees": [
@@ -335,8 +407,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794620895705",
+      "due_date": "1796022000000",
+      "date_updated": "1795876769786",
       "date_closed": null,
       "list": "murilo tudéia"
     },
@@ -444,8 +516,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1795699772017",
+      "due_date": "1796367600000",
+      "date_updated": "1795876542083",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -480,8 +552,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1795700670843",
+      "due_date": "1796108400000",
+      "date_updated": "1795876011968",
       "date_closed": null,
       "list": "samuel thobias"
     },
@@ -498,8 +570,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794196874875",
+      "due_date": "1796281200000",
+      "date_updated": "1795876715012",
       "date_closed": null,
       "list": "crm"
     },
@@ -516,8 +588,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1795699742566",
+      "due_date": "1796194800000",
+      "date_updated": "1795876688864",
       "date_closed": null,
       "list": "crm"
     },
@@ -572,8 +644,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794535587643",
+      "due_date": "1796367600000",
+      "date_updated": "1795876549547",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -591,8 +663,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1795699733472",
+      "due_date": "1796194800000",
+      "date_updated": "1795876670965",
       "date_closed": null,
       "list": "crm"
     },
@@ -609,8 +681,8 @@
       "tags": [
         "estudo"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794428438662",
+      "due_date": "1796367600000",
+      "date_updated": "1795876756998",
       "date_closed": null,
       "list": "estudos"
     },
@@ -627,8 +699,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1795615534647",
+      "due_date": "1796022000000",
+      "date_updated": "1795876358358",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -663,8 +735,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794535578342",
+      "due_date": "1796367600000",
+      "date_updated": "1795876368859",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -765,15 +837,15 @@
       "name": "[enviar informações da permuta] @stela store",
       "status": "backlog",
       "url": "https://app.clickup.com/t/wdwmbdnxdw",
-      "priority": "normal",
+      "priority": "low",
       "assignees": [
         "Karol"
       ],
       "tags": [
         "comercial"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794196847394",
+      "due_date": "1796367600000",
+      "date_updated": "1795876750533",
       "date_closed": null,
       "list": "stela store"
     },
@@ -1157,8 +1229,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794196840633",
+      "due_date": "1796367600000",
+      "date_updated": "1795876614198",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -1263,8 +1335,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794196885267",
+      "due_date": "1796972400000",
+      "date_updated": "1795876342487",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -1309,7 +1381,7 @@
       "name": "[site institucional] @takai",
       "status": "em progresso",
       "url": "https://app.clickup.com/t/86ahutae3",
-      "priority": "low",
+      "priority": "urgent",
       "assignees": [
         "Karol",
         "Talita Dovigo"
@@ -1317,8 +1389,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1795481127562",
+      "due_date": "1796367600000",
+      "date_updated": "1795876994505",
       "date_closed": null,
       "list": "site institucional"
     },
@@ -2021,8 +2093,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794196880127",
+      "due_date": "1796108400000",
+      "date_updated": "1795876649759",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -2169,15 +2241,15 @@
       "name": "enviar avaliação do google para os clientes",
       "status": "não iniciado",
       "url": "https://app.clickup.com/t/86aeve545",
-      "priority": "normal",
+      "priority": "low",
       "assignees": [
         "Karol"
       ],
       "tags": [
         "estratégia"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794196828717",
+      "due_date": "1796367600000",
+      "date_updated": "1795876383331",
       "date_closed": null,
       "list": "tarefas"
     },
