@@ -1,6 +1,24 @@
 {
   "tasks": [
     {
+      "id": "wdwmbdz3vh",
+      "custom_id": null,
+      "name": "[moderação do instagram] @cassandra von zuben",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdz3vh",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "estratégia"
+      ],
+      "due_date": "1796108400000",
+      "date_updated": "1796009910668",
+      "date_closed": null,
+      "list": "cassandra"
+    },
+    {
       "id": "wdwmbdz00a",
       "custom_id": null,
       "name": "[tutoria] @ebac",
@@ -468,24 +486,6 @@
       "list": "olhar da diversidade"
     },
     {
-      "id": "wdwmbdved3",
-      "custom_id": null,
-      "name": "[moderação do instagram] @cassandra von zuben",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdved3",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1795762800000",
-      "date_updated": "1794534881854",
-      "date_closed": null,
-      "list": "cassandra"
-    },
-    {
       "id": "wdwmbdvdaf",
       "custom_id": null,
       "name": "[moderação do instagram] @bellacasa",
@@ -606,8 +606,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1795762800000",
-      "date_updated": "1794621433553",
+      "due_date": "1796108400000",
+      "date_updated": "1796009900015",
       "date_closed": null,
       "list": "stela store"
     },
