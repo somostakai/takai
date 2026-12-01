@@ -1,6 +1,78 @@
 {
   "tasks": [
     {
+      "id": "wdwmbdzcfu",
+      "custom_id": null,
+      "name": "[tutoria] @ebac",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdzcfu",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "mentoria"
+      ],
+      "due_date": "1796108400000",
+      "date_updated": "1796092328011",
+      "date_closed": null,
+      "list": "mentorias"
+    },
+    {
+      "id": "wdwmbdzcft",
+      "custom_id": null,
+      "name": "[moderação do instagram] @murilo tudéia",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdzcft",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "estratégia"
+      ],
+      "due_date": "1796194800000",
+      "date_updated": "1796092321688",
+      "date_closed": null,
+      "list": "murilo tudéia"
+    },
+    {
+      "id": "wdwmbdz8uv",
+      "custom_id": null,
+      "name": "recebimentos de pagamentos",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdz8uv",
+      "priority": "high",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "organização"
+      ],
+      "due_date": "1798700400000",
+      "date_updated": "1796067732239",
+      "date_closed": null,
+      "list": "tarefas"
+    },
+    {
+      "id": "wdwmbdz62p",
+      "custom_id": null,
+      "name": "[moderação do instagram] @olhar da diversidade",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdz62p",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "estratégia"
+      ],
+      "due_date": "1796194800000",
+      "date_updated": "1796052138443",
+      "date_closed": null,
+      "list": "olhar da diversidade"
+    },
+    {
       "id": "wdwmbdz3vh",
       "custom_id": null,
       "name": "[moderação do instagram] @cassandra von zuben",
@@ -17,24 +89,6 @@
       "date_updated": "1796009910668",
       "date_closed": null,
       "list": "cassandra"
-    },
-    {
-      "id": "wdwmbdz00a",
-      "custom_id": null,
-      "name": "[tutoria] @ebac",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdz00a",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "mentoria"
-      ],
-      "due_date": "1796022000000",
-      "date_updated": "1795876984333",
-      "date_closed": null,
-      "list": "mentorias"
     },
     {
       "id": "wdwmbdz007",
@@ -58,7 +112,7 @@
       "id": "wdwmbdz006",
       "custom_id": null,
       "name": "organização do evento da @ebac",
-      "status": "priorizado",
+      "status": "em andamento",
       "url": "https://app.clickup.com/t/wdwmbdz006",
       "priority": "urgent",
       "assignees": [
@@ -67,8 +121,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795876445947",
+      "due_date": "1796108400000",
+      "date_updated": "1796051836411",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -78,15 +132,15 @@
       "name": "[material da aula de ozônio] @samuel thobias",
       "status": "em progresso",
       "url": "https://app.clickup.com/t/wdwmbdz004",
-      "priority": "urgent",
+      "priority": "low",
       "assignees": [
         "Karol"
       ],
       "tags": [
         "documentação"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795876052642",
+      "due_date": "1796108400000",
+      "date_updated": "1796124001814",
       "date_closed": null,
       "list": "samuel thobias"
     },
@@ -145,24 +199,6 @@
       "list": "gladys ribeiro"
     },
     {
-      "id": "wdwmbdywdr",
-      "custom_id": null,
-      "name": "[moderação do instagram] @murilo tudéia",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdywdr",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1796022000000",
-      "date_updated": "1795782733889",
-      "date_closed": null,
-      "list": "murilo tudéia"
-    },
-    {
       "id": "wdwmbdyvje",
       "custom_id": null,
       "name": "oficina de IA para advogados",
@@ -175,28 +211,10 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795873825142",
+      "due_date": "1796194800000",
+      "date_updated": "1796044951701",
       "date_closed": null,
       "list": "tarefas"
-    },
-    {
-      "id": "wdwmbdyrg0",
-      "custom_id": null,
-      "name": "[moderação do instagram] @olhar da diversidade",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdyrg0",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1796022000000",
-      "date_updated": "1795700495254",
-      "date_closed": null,
-      "list": "olhar da diversidade"
     },
     {
       "id": "wdwmbdyhqc",
@@ -209,8 +227,8 @@
         "Karol"
       ],
       "tags": [],
-      "due_date": "1796022000000",
-      "date_updated": "1795876557927",
+      "due_date": "1796108400000",
+      "date_updated": "1796093474031",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -233,25 +251,6 @@
       "list": "tarefas"
     },
     {
-      "id": "wdwmbdybvn",
-      "custom_id": null,
-      "name": "[gravação de conteúdos] @murilo tudéia",
-      "status": "em progresso",
-      "url": "https://app.clickup.com/t/wdwmbdybvn",
-      "priority": "urgent",
-      "assignees": [
-        "Tainara Nogueira",
-        "Karol"
-      ],
-      "tags": [
-        "conteúdo"
-      ],
-      "due_date": "1796022000000",
-      "date_updated": "1795828437485",
-      "date_closed": null,
-      "list": "murilo tudéia"
-    },
-    {
       "id": "wdwmbdyb44",
       "custom_id": null,
       "name": "[growth] @henrique zalaf",
@@ -264,8 +263,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795740591678",
+      "due_date": "1796194800000",
+      "date_updated": "1796044776723",
       "date_closed": null,
       "list": "crm"
     },
@@ -275,22 +274,22 @@
       "name": "[growth e branding] @studio 19.62",
       "status": "qualificação",
       "url": "https://app.clickup.com/t/wdwmbdyb33",
-      "priority": "urgent",
+      "priority": "normal",
       "assignees": [
         "Karol"
       ],
       "tags": [
         "comercial"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795876681070",
+      "due_date": "1796108400000",
+      "date_updated": "1796091893188",
       "date_closed": null,
       "list": "crm"
     },
     {
       "id": "wdwmbdy8zp",
       "custom_id": null,
-      "name": "buscar eventos dos próximos dois meses para captar",
+      "name": "outbound semanal",
       "status": "priorizado",
       "url": "https://app.clickup.com/t/wdwmbdy8zp",
       "priority": "high",
@@ -300,8 +299,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795833698554",
+      "due_date": "1796194800000",
+      "date_updated": "1796092391198",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -311,15 +310,15 @@
       "name": "atualizar o caixa financeiro",
       "status": "priorizado",
       "url": "https://app.clickup.com/t/wdwmbdy4eh",
-      "priority": "low",
+      "priority": "high",
       "assignees": [
         "Karol"
       ],
       "tags": [
         "organização"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795877007722",
+      "due_date": "1796108400000",
+      "date_updated": "1796091876881",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -370,8 +369,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1794629220491",
+      "due_date": "1796108400000",
+      "date_updated": "1796123928881",
       "date_closed": null,
       "list": "stela store"
     },
@@ -412,25 +411,6 @@
       "list": "ksdy sousa"
     },
     {
-      "id": "wdwmbdwucm",
-      "custom_id": null,
-      "name": "[criação de peças gráficas] @murilo tudéia",
-      "status": "em progresso",
-      "url": "https://app.clickup.com/t/wdwmbdwucm",
-      "priority": "normal",
-      "assignees": [
-        "Karol",
-        "Tainara Nogueira"
-      ],
-      "tags": [
-        "conteúdo"
-      ],
-      "due_date": "1796022000000",
-      "date_updated": "1795876769786",
-      "date_closed": null,
-      "list": "murilo tudéia"
-    },
-    {
       "id": "wdwmbdwgh4",
       "custom_id": null,
       "name": "[visual template] @prioriti",
@@ -444,8 +424,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1795790760532",
+      "due_date": "1796367600000",
+      "date_updated": "1796093439612",
       "date_closed": null,
       "list": "crm"
     },
@@ -468,24 +448,6 @@
       "list": "gladys ribeiro"
     },
     {
-      "id": "wdwmbdvv0b",
-      "custom_id": null,
-      "name": "[criação de peças gráficas] @olhar da diversidade",
-      "status": "em progresso",
-      "url": "https://app.clickup.com/t/wdwmbdvv0b",
-      "priority": "high",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "conteúdo"
-      ],
-      "due_date": "1796022000000",
-      "date_updated": "1795833627808",
-      "date_closed": null,
-      "list": "olhar da diversidade"
-    },
-    {
       "id": "wdwmbdvdaf",
       "custom_id": null,
       "name": "[moderação do instagram] @bellacasa",
@@ -498,8 +460,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795615583687",
+      "due_date": "1796108400000",
+      "date_updated": "1796123991801",
       "date_closed": null,
       "list": "bellacasa"
     },
@@ -518,24 +480,6 @@
       ],
       "due_date": "1796367600000",
       "date_updated": "1795876542083",
-      "date_closed": null,
-      "list": "tarefas"
-    },
-    {
-      "id": "wdwmbdvank",
-      "custom_id": null,
-      "name": "recebimentos de pagamentos",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdvank",
-      "priority": "high",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "organização"
-      ],
-      "due_date": "1796022000000",
-      "date_updated": "1793670591605",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -699,8 +643,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795876358358",
+      "due_date": "1796194800000",
+      "date_updated": "1796091901708",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -753,8 +697,8 @@
       "tags": [
         "mentoria"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795699683766",
+      "due_date": "1796108400000",
+      "date_updated": "1796051955722",
       "date_closed": null,
       "list": "mentorias"
     },
@@ -790,8 +734,8 @@
       "tags": [
         "identidade"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795740564282",
+      "due_date": "1796194800000",
+      "date_updated": "1796093406464",
       "date_closed": null,
       "list": "branding de marca"
     },
@@ -862,8 +806,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1794621470644",
+      "due_date": "1796108400000",
+      "date_updated": "1796123980977",
       "date_closed": null,
       "list": "laface concept"
     },
@@ -916,8 +860,8 @@
       "tags": [
         "organização"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795740664151",
+      "due_date": "1796108400000",
+      "date_updated": "1796123919773",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -1174,8 +1118,8 @@
       "tags": [
         "identidade"
       ],
-      "due_date": "1796022000000",
-      "date_updated": "1795740579810",
+      "due_date": "1796108400000",
+      "date_updated": "1796045760177",
       "date_closed": null,
       "list": "branding de marca"
     },
@@ -2093,8 +2037,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1795876649759",
+      "due_date": "1796367600000",
+      "date_updated": "1796093454239",
       "date_closed": null,
       "list": "tarefas"
     },
