@@ -1,17 +1,5 @@
 [
   {
-    "summary": "[mentoria de evolução profissional] takai ᨒ ronan emiliano",
-    "start": "2026-12-01T18:00:00-03:00",
-    "end": "2026-12-01T19:00:00-03:00",
-    "allDay": false,
-    "location": null,
-    "attendees": [
-      "ronan0400@outlook.com"
-    ],
-    "hasMeet": true,
-    "htmlLink": "https://www.google.com/calendar/event?eid=MmJjamkyOWRyMGo0M3VsbDJ1cW9pNzQxdjRfMjAyNjExMjZUMjEzMDAwWiB0YWthaUBzb21vc3Rha2FpLmNvbS5icg&ctz=America/Sao_Paulo"
-  },
-  {
     "summary": "[reunião] controladoria da takai",
     "start": "2026-12-02T10:30:00-03:00",
     "end": "2026-12-02T11:30:00-03:00",
@@ -242,5 +230,15 @@
     "attendees": [],
     "hasMeet": false,
     "htmlLink": "https://www.google.com/calendar/event?eid=YnViaTg0ZzNtcWZ2cXZkZGhzZHZwM2E2MWdfMjAyNjEyMjhUMDMwMDAwWiB0YWthaUBzb21vc3Rha2FpLmNvbS5icg&ctz=America/Sao_Paulo"
+  },
+  {
+    "summary": "creative day",
+    "start": "2027-01-01T08:30:00-03:00",
+    "end": "2027-01-01T17:30:00-03:00",
+    "allDay": false,
+    "location": null,
+    "attendees": [],
+    "hasMeet": false,
+    "htmlLink": "https://www.google.com/calendar/event?eid=aTNmNGUzdnZnMG1nOTgxMDd0cHIzc2NyNWtfMjAyNzAxMDFUMTEzMDAwWiB0YWthaUBzb21vc3Rha2FpLmNvbS5icg&ctz=America/Sao_Paulo"
   }
 ]

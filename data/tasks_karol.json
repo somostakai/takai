@@ -1,11 +1,11 @@
 {
   "tasks": [
     {
-      "id": "wdwmbdzcfu",
+      "id": "wdwmbdzkfe",
       "custom_id": null,
       "name": "[tutoria] @ebac",
       "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdzcfu",
+      "url": "https://app.clickup.com/t/wdwmbdzkfe",
       "priority": "low",
       "assignees": [
         "Karol"
@@ -13,17 +13,53 @@
       "tags": [
         "mentoria"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1796092328011",
+      "due_date": "1796194800000",
+      "date_updated": "1796175477967",
       "date_closed": null,
       "list": "mentorias"
     },
     {
-      "id": "wdwmbdzcft",
+      "id": "wdwmbdzkfd",
       "custom_id": null,
-      "name": "[moderação do instagram] @murilo tudéia",
+      "name": "[moderação do instagram] @cassandra von zuben",
       "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdzcft",
+      "url": "https://app.clickup.com/t/wdwmbdzkfd",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "estratégia"
+      ],
+      "due_date": "1796281200000",
+      "date_updated": "1796175464949",
+      "date_closed": null,
+      "list": "cassandra"
+    },
+    {
+      "id": "wdwmbdzkfc",
+      "custom_id": null,
+      "name": "[moderação do instagram] @ksdy sousa",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdzkfc",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "estratégia"
+      ],
+      "due_date": "1796281200000",
+      "date_updated": "1796175459578",
+      "date_closed": null,
+      "list": "ksdy sousa"
+    },
+    {
+      "id": "wdwmbdzkfa",
+      "custom_id": null,
+      "name": "[moderação do instagram] @stela store",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdzkfa",
       "priority": "low",
       "assignees": [
         "Karol"
@@ -32,9 +68,117 @@
         "estratégia"
       ],
       "due_date": "1796194800000",
-      "date_updated": "1796092321688",
+      "date_updated": "1796175301708",
       "date_closed": null,
-      "list": "murilo tudéia"
+      "list": "stela store"
+    },
+    {
+      "id": "wdwmbdzkf9",
+      "custom_id": null,
+      "name": "[moderação do instagram] @gladys ribeiro",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdzkf9",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "estratégia"
+      ],
+      "due_date": "1796281200000",
+      "date_updated": "1796175292554",
+      "date_closed": null,
+      "list": "gladys ribeiro"
+    },
+    {
+      "id": "wdwmbdzkf8",
+      "custom_id": null,
+      "name": "[moderação do instagram] @bellacasa",
+      "status": "backlog",
+      "url": "https://app.clickup.com/t/wdwmbdzkf8",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "estratégia"
+      ],
+      "due_date": "1796367600000",
+      "date_updated": "1796175285102",
+      "date_closed": null,
+      "list": "bellacasa"
+    },
+    {
+      "id": "wdwmbdzkf7",
+      "custom_id": null,
+      "name": "[moderação do instagram] @laface concept",
+      "status": "backlog",
+      "url": "https://app.clickup.com/t/wdwmbdzkf7",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "estratégia"
+      ],
+      "due_date": "1796367600000",
+      "date_updated": "1796175278290",
+      "date_closed": null,
+      "list": "laface concept"
+    },
+    {
+      "id": "wdwmbdzhph",
+      "custom_id": null,
+      "name": "gravar conteúdo para a @ebac",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdzhph",
+      "priority": "high",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "conteúdo"
+      ],
+      "due_date": "1796194800000",
+      "date_updated": "1796151894510",
+      "date_closed": null,
+      "list": "tarefas"
+    },
+    {
+      "id": "wdwmbdzgu8",
+      "custom_id": null,
+      "name": "refinamento mensal do backlog",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdzgu8",
+      "priority": "normal",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "organização"
+      ],
+      "due_date": "1796367600000",
+      "date_updated": "1796148283812",
+      "date_closed": null,
+      "list": "tarefas"
+    },
+    {
+      "id": "wdwmbdzgu5",
+      "custom_id": null,
+      "name": "atualizar o caixa financeiro",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdzgu5",
+      "priority": "high",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "organização"
+      ],
+      "due_date": "1796194800000",
+      "date_updated": "1796148268368",
+      "date_closed": null,
+      "list": "tarefas"
     },
     {
       "id": "wdwmbdz8uv",
@@ -73,24 +217,6 @@
       "list": "olhar da diversidade"
     },
     {
-      "id": "wdwmbdz3vh",
-      "custom_id": null,
-      "name": "[moderação do instagram] @cassandra von zuben",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdz3vh",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1796108400000",
-      "date_updated": "1796009910668",
-      "date_closed": null,
-      "list": "cassandra"
-    },
-    {
       "id": "wdwmbdz007",
       "custom_id": null,
       "name": "padronizar a apresentação institucional",
@@ -121,8 +247,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1796051836411",
+      "due_date": "1796194800000",
+      "date_updated": "1796153854099",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -139,8 +265,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1796124001814",
+      "due_date": "1796194800000",
+      "date_updated": "1796175470541",
       "date_closed": null,
       "list": "samuel thobias"
     },
@@ -161,24 +287,6 @@
       "date_updated": "1795875995579",
       "date_closed": null,
       "list": "samuel thobias"
-    },
-    {
-      "id": "wdwmbdyzng",
-      "custom_id": null,
-      "name": "[moderação do instagram] @ksdy sousa",
-      "status": "backlog",
-      "url": "https://app.clickup.com/t/wdwmbdyzng",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1796108400000",
-      "date_updated": "1795833550061",
-      "date_closed": null,
-      "list": "ksdy sousa"
     },
     {
       "id": "wdwmbdyzmp",
@@ -227,8 +335,8 @@
         "Karol"
       ],
       "tags": [],
-      "due_date": "1796108400000",
-      "date_updated": "1796093474031",
+      "due_date": "1796194800000",
+      "date_updated": "1796175444883",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -272,7 +380,7 @@
       "id": "wdwmbdyb33",
       "custom_id": null,
       "name": "[growth e branding] @studio 19.62",
-      "status": "qualificação",
+      "status": "follow-up",
       "url": "https://app.clickup.com/t/wdwmbdyb33",
       "priority": "normal",
       "assignees": [
@@ -281,8 +389,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1796091893188",
+      "due_date": "1796626800000",
+      "date_updated": "1796155306868",
       "date_closed": null,
       "list": "crm"
     },
@@ -301,24 +409,6 @@
       ],
       "due_date": "1796194800000",
       "date_updated": "1796092391198",
-      "date_closed": null,
-      "list": "tarefas"
-    },
-    {
-      "id": "wdwmbdy4eh",
-      "custom_id": null,
-      "name": "atualizar o caixa financeiro",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdy4eh",
-      "priority": "high",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "organização"
-      ],
-      "due_date": "1796108400000",
-      "date_updated": "1796091876881",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -369,8 +459,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1796123928881",
+      "due_date": "1796194800000",
+      "date_updated": "1796175438175",
       "date_closed": null,
       "list": "stela store"
     },
@@ -387,8 +477,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1795876940093",
+      "due_date": "1796194800000",
+      "date_updated": "1796175431907",
       "date_closed": null,
       "list": "laface concept"
     },
@@ -411,6 +501,25 @@
       "list": "ksdy sousa"
     },
     {
+      "id": "wdwmbdwv7r",
+      "custom_id": null,
+      "name": "[criação de peças gráficas] @bellacasa",
+      "status": "em progresso",
+      "url": "https://app.clickup.com/t/wdwmbdwv7r",
+      "priority": "high",
+      "assignees": [
+        "Tainara Nogueira",
+        "Karol"
+      ],
+      "tags": [
+        "conteúdo"
+      ],
+      "due_date": "1796281200000",
+      "date_updated": "1796175408406",
+      "date_closed": null,
+      "list": "bellacasa"
+    },
+    {
       "id": "wdwmbdwgh4",
       "custom_id": null,
       "name": "[visual template] @prioriti",
@@ -428,42 +537,6 @@
       "date_updated": "1796093439612",
       "date_closed": null,
       "list": "crm"
-    },
-    {
-      "id": "wdwmbdvxpg",
-      "custom_id": null,
-      "name": "[moderação do instagram] @gladys ribeiro",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdvxpg",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1796108400000",
-      "date_updated": "1794534924654",
-      "date_closed": null,
-      "list": "gladys ribeiro"
-    },
-    {
-      "id": "wdwmbdvdaf",
-      "custom_id": null,
-      "name": "[moderação do instagram] @bellacasa",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdvdaf",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1796108400000",
-      "date_updated": "1796123991801",
-      "date_closed": null,
-      "list": "bellacasa"
     },
     {
       "id": "wdwmbdvarj",
@@ -496,8 +569,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1795876011968",
+      "due_date": "1796194800000",
+      "date_updated": "1796175426484",
       "date_closed": null,
       "list": "samuel thobias"
     },
@@ -536,24 +609,6 @@
       "date_updated": "1795876688864",
       "date_closed": null,
       "list": "crm"
-    },
-    {
-      "id": "wdwmbduyrv",
-      "custom_id": null,
-      "name": "[moderação do instagram] @stela store",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbduyrv",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1796108400000",
-      "date_updated": "1796009900015",
-      "date_closed": null,
-      "list": "stela store"
     },
     {
       "id": "wdwmbduptt",
@@ -661,8 +716,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1795833617648",
+      "due_date": "1796194800000",
+      "date_updated": "1796175310381",
       "date_closed": null,
       "list": "cassandra"
     },
@@ -683,24 +738,6 @@
       "date_updated": "1795876368859",
       "date_closed": null,
       "list": "tarefas"
-    },
-    {
-      "id": "wdwmbdraub",
-      "custom_id": null,
-      "name": "[mentoria de evolução] @ronan emiliano",
-      "status": "em progresso",
-      "url": "https://app.clickup.com/t/wdwmbdraub",
-      "priority": "high",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "mentoria"
-      ],
-      "due_date": "1796108400000",
-      "date_updated": "1796051955722",
-      "date_closed": null,
-      "list": "mentorias"
     },
     {
       "id": "wdwmbdradf",
@@ -794,24 +831,6 @@
       "list": "stela store"
     },
     {
-      "id": "wdwmbdnwtp",
-      "custom_id": null,
-      "name": "[moderação do instagram] @laface concept",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdnwtp",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1796108400000",
-      "date_updated": "1796123980977",
-      "date_closed": null,
-      "list": "laface concept"
-    },
-    {
       "id": "wdwmbdnwnq",
       "custom_id": null,
       "name": "[artes e posts] @bruná barbosa",
@@ -846,24 +865,6 @@
       "date_updated": "1795782718153",
       "date_closed": null,
       "list": "crm"
-    },
-    {
-      "id": "wdwmbdnpd6",
-      "custom_id": null,
-      "name": "refinamento mensal do backlog",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdnpd6",
-      "priority": "normal",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "organização"
-      ],
-      "due_date": "1796108400000",
-      "date_updated": "1796123919773",
-      "date_closed": null,
-      "list": "tarefas"
     },
     {
       "id": "wdwmbdkdh1",
@@ -1118,8 +1119,8 @@
       "tags": [
         "identidade"
       ],
-      "due_date": "1796108400000",
-      "date_updated": "1796045760177",
+      "due_date": "1796194800000",
+      "date_updated": "1796175372659",
       "date_closed": null,
       "list": "branding de marca"
     },
