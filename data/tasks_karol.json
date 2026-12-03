@@ -1,6 +1,24 @@
 {
   "tasks": [
     {
+      "id": "wdwmbdztzm",
+      "custom_id": null,
+      "name": "[moderação do instagram] @olhar da diversidade",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdztzm",
+      "priority": "low",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "estratégia"
+      ],
+      "due_date": "1796367600000",
+      "date_updated": "1796232508084",
+      "date_closed": null,
+      "list": "olhar da diversidade"
+    },
+    {
       "id": "wdwmbdzkfe",
       "custom_id": null,
       "name": "[tutoria] @ebac",
@@ -13,8 +31,8 @@
       "tags": [
         "mentoria"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796175477967",
+      "due_date": "1796281200000",
+      "date_updated": "1796232524893",
       "date_closed": null,
       "list": "mentorias"
     },
@@ -67,8 +85,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796175301708",
+      "due_date": "1796281200000",
+      "date_updated": "1796232520741",
       "date_closed": null,
       "list": "stela store"
     },
@@ -127,24 +145,6 @@
       "list": "laface concept"
     },
     {
-      "id": "wdwmbdzhph",
-      "custom_id": null,
-      "name": "gravar conteúdo para a @ebac",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdzhph",
-      "priority": "high",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "conteúdo"
-      ],
-      "due_date": "1796194800000",
-      "date_updated": "1796151894510",
-      "date_closed": null,
-      "list": "tarefas"
-    },
-    {
       "id": "wdwmbdzgu8",
       "custom_id": null,
       "name": "refinamento mensal do backlog",
@@ -175,8 +175,8 @@
       "tags": [
         "organização"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796148268368",
+      "due_date": "1796367600000",
+      "date_updated": "1796232352003",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -199,24 +199,6 @@
       "list": "tarefas"
     },
     {
-      "id": "wdwmbdz62p",
-      "custom_id": null,
-      "name": "[moderação do instagram] @olhar da diversidade",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdz62p",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1796194800000",
-      "date_updated": "1796052138443",
-      "date_closed": null,
-      "list": "olhar da diversidade"
-    },
-    {
       "id": "wdwmbdz007",
       "custom_id": null,
       "name": "padronizar a apresentação institucional",
@@ -229,8 +211,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1795876531556",
+      "due_date": "1796367600000",
+      "date_updated": "1796232358115",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -240,15 +222,15 @@
       "name": "organização do evento da @ebac",
       "status": "em andamento",
       "url": "https://app.clickup.com/t/wdwmbdz006",
-      "priority": "urgent",
+      "priority": "high",
       "assignees": [
         "Karol"
       ],
       "tags": [
         "documentação"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796153854099",
+      "due_date": "1796281200000",
+      "date_updated": "1796262600622",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -265,8 +247,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796175470541",
+      "due_date": "1796367600000",
+      "date_updated": "1796299874622",
       "date_closed": null,
       "list": "samuel thobias"
     },
@@ -283,8 +265,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1795875995579",
+      "due_date": "1796367600000",
+      "date_updated": "1796232464099",
       "date_closed": null,
       "list": "samuel thobias"
     },
@@ -319,8 +301,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796044951701",
+      "due_date": "1796281200000",
+      "date_updated": "1796232459433",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -335,8 +317,8 @@
         "Karol"
       ],
       "tags": [],
-      "due_date": "1796194800000",
-      "date_updated": "1796175444883",
+      "due_date": "1796281200000",
+      "date_updated": "1796232485315",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -371,8 +353,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796044776723",
+      "due_date": "1796367600000",
+      "date_updated": "1796222782157",
       "date_closed": null,
       "list": "crm"
     },
@@ -407,8 +389,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796092391198",
+      "due_date": "1796281200000",
+      "date_updated": "1796232345585",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -459,8 +441,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796175438175",
+      "due_date": "1796281200000",
+      "date_updated": "1796232445596",
       "date_closed": null,
       "list": "stela store"
     },
@@ -477,8 +459,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796175431907",
+      "due_date": "1796281200000",
+      "date_updated": "1796232440514",
       "date_closed": null,
       "list": "laface concept"
     },
@@ -506,7 +488,7 @@
       "name": "[criação de peças gráficas] @bellacasa",
       "status": "em progresso",
       "url": "https://app.clickup.com/t/wdwmbdwv7r",
-      "priority": "high",
+      "priority": "urgent",
       "assignees": [
         "Tainara Nogueira",
         "Karol"
@@ -515,7 +497,7 @@
         "conteúdo"
       ],
       "due_date": "1796281200000",
-      "date_updated": "1796175408406",
+      "date_updated": "1796262590788",
       "date_closed": null,
       "list": "bellacasa"
     },
@@ -569,8 +551,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796175426484",
+      "due_date": "1796626800000",
+      "date_updated": "1796232421862",
       "date_closed": null,
       "list": "samuel thobias"
     },
@@ -605,8 +587,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1795876688864",
+      "due_date": "1796281200000",
+      "date_updated": "1796232480383",
       "date_closed": null,
       "list": "crm"
     },
@@ -662,8 +644,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1795876670965",
+      "due_date": "1796626800000",
+      "date_updated": "1796227609958",
       "date_closed": null,
       "list": "crm"
     },
@@ -698,8 +680,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796091901708",
+      "due_date": "1796367600000",
+      "date_updated": "1796232474270",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -716,8 +698,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796175310381",
+      "due_date": "1796281200000",
+      "date_updated": "1796232430953",
       "date_closed": null,
       "list": "cassandra"
     },
@@ -771,8 +753,8 @@
       "tags": [
         "identidade"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796093406464",
+      "due_date": "1796281200000",
+      "date_updated": "1796232337819",
       "date_closed": null,
       "list": "branding de marca"
     },
@@ -1119,8 +1101,8 @@
       "tags": [
         "identidade"
       ],
-      "due_date": "1796194800000",
-      "date_updated": "1796175372659",
+      "due_date": "1796281200000",
+      "date_updated": "1796232333136",
       "date_closed": null,
       "list": "branding de marca"
     },
