@@ -31,8 +31,8 @@
       "tags": [
         "mentoria"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796232524893",
+      "due_date": "1796367600000",
+      "date_updated": "1796305646323",
       "date_closed": null,
       "list": "mentorias"
     },
@@ -49,8 +49,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796175464949",
+      "due_date": "1796799600000",
+      "date_updated": "1796305643738",
       "date_closed": null,
       "list": "cassandra"
     },
@@ -67,8 +67,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796175459578",
+      "due_date": "1796799600000",
+      "date_updated": "1796305637376",
       "date_closed": null,
       "list": "ksdy sousa"
     },
@@ -85,8 +85,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796232520741",
+      "due_date": "1796799600000",
+      "date_updated": "1796305640522",
       "date_closed": null,
       "list": "stela store"
     },
@@ -103,8 +103,8 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796175292554",
+      "due_date": "1796799600000",
+      "date_updated": "1796305634127",
       "date_closed": null,
       "list": "gladys ribeiro"
     },
@@ -301,8 +301,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796232459433",
+      "due_date": "1796626800000",
+      "date_updated": "1796305533469",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -317,8 +317,8 @@
         "Karol"
       ],
       "tags": [],
-      "due_date": "1796281200000",
-      "date_updated": "1796232485315",
+      "due_date": "1796367600000",
+      "date_updated": "1796305621345",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -389,8 +389,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796232345585",
+      "due_date": "1796367600000",
+      "date_updated": "1796305419404",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -441,8 +441,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796232445596",
+      "due_date": "1796367600000",
+      "date_updated": "1796305521716",
       "date_closed": null,
       "list": "stela store"
     },
@@ -459,8 +459,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796232440514",
+      "due_date": "1796367600000",
+      "date_updated": "1796305528778",
       "date_closed": null,
       "list": "laface concept"
     },
@@ -477,8 +477,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1795876911868",
+      "due_date": "1796367600000",
+      "date_updated": "1796305513188",
       "date_closed": null,
       "list": "ksdy sousa"
     },
@@ -496,8 +496,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796262590788",
+      "due_date": "1796367600000",
+      "date_updated": "1796333297750",
       "date_closed": null,
       "list": "bellacasa"
     },
@@ -560,7 +560,7 @@
       "id": "wdwmbdv0n0",
       "custom_id": null,
       "name": "[branding] @diana rios",
-      "status": "qualificação",
+      "status": "perdido",
       "url": "https://app.clickup.com/t/wdwmbdv0n0",
       "priority": "normal",
       "assignees": [
@@ -570,7 +570,7 @@
         "comercial"
       ],
       "due_date": "1796281200000",
-      "date_updated": "1795876715012",
+      "date_updated": "1796305481524",
       "date_closed": null,
       "list": "crm"
     },
@@ -578,7 +578,7 @@
       "id": "wdwmbdv0km",
       "custom_id": null,
       "name": "[mentoria de transição] @gabriela mafra",
-      "status": "qualificação",
+      "status": "perdido",
       "url": "https://app.clickup.com/t/wdwmbdv0km",
       "priority": "low",
       "assignees": [
@@ -588,7 +588,7 @@
         "comercial"
       ],
       "due_date": "1796281200000",
-      "date_updated": "1796232480383",
+      "date_updated": "1796305608207",
       "date_closed": null,
       "list": "crm"
     },
@@ -698,8 +698,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796232430953",
+      "due_date": "1796367600000",
+      "date_updated": "1796305466107",
       "date_closed": null,
       "list": "cassandra"
     },
@@ -745,7 +745,7 @@
       "name": "[branding de marca] @karina lopes",
       "status": "bloqueado",
       "url": "https://app.clickup.com/t/wdwmbdqp4f",
-      "priority": "high",
+      "priority": "low",
       "assignees": [
         "Karol",
         "Talita Dovigo"
@@ -753,8 +753,8 @@
       "tags": [
         "identidade"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796232337819",
+      "due_date": "1796367600000",
+      "date_updated": "1796305541359",
       "date_closed": null,
       "list": "branding de marca"
     },
@@ -1092,7 +1092,7 @@
       "name": "[branding de marca] @ana prevatto",
       "status": "bloqueado",
       "url": "https://app.clickup.com/t/wdwmbdbrdx",
-      "priority": "high",
+      "priority": "normal",
       "assignees": [
         "Karol",
         "Talita Dovigo",
@@ -1101,8 +1101,8 @@
       "tags": [
         "identidade"
       ],
-      "due_date": "1796281200000",
-      "date_updated": "1796232333136",
+      "due_date": "1796626800000",
+      "date_updated": "1796307533706",
       "date_closed": null,
       "list": "branding de marca"
     },
