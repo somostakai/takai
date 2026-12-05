@@ -1,11 +1,47 @@
 {
   "tasks": [
     {
-      "id": "wdwmbdztzm",
+      "id": "wdwmbe04gj",
       "custom_id": null,
-      "name": "[moderação do instagram] @olhar da diversidade",
-      "status": "priorizado",
-      "url": "https://app.clickup.com/t/wdwmbdztzm",
+      "name": "[criar material do antes e depois do arquiteto] @bellacasa",
+      "status": "backlog",
+      "url": "https://app.clickup.com/t/wdwmbe04gj",
+      "priority": "high",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "documentação"
+      ],
+      "due_date": "1796799600000",
+      "date_updated": "1796398581552",
+      "date_closed": null,
+      "list": "bellacasa"
+    },
+    {
+      "id": "wdwmbe04gb",
+      "custom_id": null,
+      "name": "[preparação do relatório e reunião presencial] @bellacasa",
+      "status": "backlog",
+      "url": "https://app.clickup.com/t/wdwmbe04gb",
+      "priority": "high",
+      "assignees": [
+        "Karol"
+      ],
+      "tags": [
+        "documentação"
+      ],
+      "due_date": "1796713200000",
+      "date_updated": "1796398483760",
+      "date_closed": null,
+      "list": "bellacasa"
+    },
+    {
+      "id": "wdwmbe046m",
+      "custom_id": null,
+      "name": "[moderação do instagram] @bellacasa",
+      "status": "backlog",
+      "url": "https://app.clickup.com/t/wdwmbe046m",
       "priority": "low",
       "assignees": [
         "Karol"
@@ -13,10 +49,10 @@
       "tags": [
         "estratégia"
       ],
-      "due_date": "1796367600000",
-      "date_updated": "1796232508084",
+      "due_date": "1796799600000",
+      "date_updated": "1796397045857",
       "date_closed": null,
-      "list": "olhar da diversidade"
+      "list": "bellacasa"
     },
     {
       "id": "wdwmbdzkfe",
@@ -109,24 +145,6 @@
       "list": "gladys ribeiro"
     },
     {
-      "id": "wdwmbdzkf8",
-      "custom_id": null,
-      "name": "[moderação do instagram] @bellacasa",
-      "status": "backlog",
-      "url": "https://app.clickup.com/t/wdwmbdzkf8",
-      "priority": "low",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "estratégia"
-      ],
-      "due_date": "1796367600000",
-      "date_updated": "1796175285102",
-      "date_closed": null,
-      "list": "bellacasa"
-    },
-    {
       "id": "wdwmbdzkf7",
       "custom_id": null,
       "name": "[moderação do instagram] @laface concept",
@@ -211,26 +229,8 @@
       "tags": [
         "documentação"
       ],
-      "due_date": "1796367600000",
-      "date_updated": "1796232358115",
-      "date_closed": null,
-      "list": "tarefas"
-    },
-    {
-      "id": "wdwmbdz006",
-      "custom_id": null,
-      "name": "organização do evento da @ebac",
-      "status": "em andamento",
-      "url": "https://app.clickup.com/t/wdwmbdz006",
-      "priority": "high",
-      "assignees": [
-        "Karol"
-      ],
-      "tags": [
-        "documentação"
-      ],
-      "due_date": "1796281200000",
-      "date_updated": "1796262600622",
+      "due_date": "1796972400000",
+      "date_updated": "1796398688435",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -307,6 +307,25 @@
       "list": "tarefas"
     },
     {
+      "id": "wdwmbdyhqd",
+      "custom_id": null,
+      "name": "alinhamento das artes do instagram para criação de padrão",
+      "status": "priorizado",
+      "url": "https://app.clickup.com/t/wdwmbdyhqd",
+      "priority": "urgent",
+      "assignees": [
+        "Karol",
+        "Tainara Nogueira"
+      ],
+      "tags": [
+        "conteúdo"
+      ],
+      "due_date": "1796886000000",
+      "date_updated": "1796394581652",
+      "date_closed": null,
+      "list": "tarefas"
+    },
+    {
       "id": "wdwmbdyhqc",
       "custom_id": null,
       "name": "organização do product camp",
@@ -353,8 +372,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796367600000",
-      "date_updated": "1796222782157",
+      "due_date": "1796626800000",
+      "date_updated": "1796394255261",
       "date_closed": null,
       "list": "crm"
     },
@@ -389,8 +408,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796367600000",
-      "date_updated": "1796305419404",
+      "due_date": "1796626800000",
+      "date_updated": "1796394518208",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -483,25 +502,6 @@
       "list": "ksdy sousa"
     },
     {
-      "id": "wdwmbdwv7r",
-      "custom_id": null,
-      "name": "[criação de peças gráficas] @bellacasa",
-      "status": "em progresso",
-      "url": "https://app.clickup.com/t/wdwmbdwv7r",
-      "priority": "urgent",
-      "assignees": [
-        "Tainara Nogueira",
-        "Karol"
-      ],
-      "tags": [
-        "conteúdo"
-      ],
-      "due_date": "1796367600000",
-      "date_updated": "1796333297750",
-      "date_closed": null,
-      "list": "bellacasa"
-    },
-    {
       "id": "wdwmbdwgh4",
       "custom_id": null,
       "name": "[visual template] @prioriti",
@@ -515,8 +515,8 @@
       "tags": [
         "comercial"
       ],
-      "due_date": "1796367600000",
-      "date_updated": "1796093439612",
+      "due_date": "1796799600000",
+      "date_updated": "1796398321339",
       "date_closed": null,
       "list": "crm"
     },
@@ -606,8 +606,8 @@
       "tags": [
         "evento"
       ],
-      "due_date": "1796367600000",
-      "date_updated": "1795782779566",
+      "due_date": "1796626800000",
+      "date_updated": "1796394153381",
       "date_closed": null,
       "list": "tarefas"
     },
@@ -1316,8 +1316,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796367600000",
-      "date_updated": "1795876994505",
+      "due_date": "1796626800000",
+      "date_updated": "1796393338521",
       "date_closed": null,
       "list": "site institucional"
     },
@@ -2362,8 +2362,8 @@
       "tags": [
         "conteúdo"
       ],
-      "due_date": "1796367600000",
-      "date_updated": "1795740637421",
+      "due_date": "1799391600000",
+      "date_updated": "1796394271840",
       "date_closed": null,
       "list": "tarefas"
     },
