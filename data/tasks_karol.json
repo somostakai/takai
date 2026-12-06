@@ -331,13 +331,13 @@
       "name": "organização do product camp",
       "status": "priorizado",
       "url": "https://app.clickup.com/t/wdwmbdyhqc",
-      "priority": "low",
+      "priority": "high",
       "assignees": [
         "Karol"
       ],
       "tags": [],
       "due_date": "1796367600000",
-      "date_updated": "1796305621345",
+      "date_updated": "1796530616914",
       "date_closed": null,
       "list": "tarefas"
     },
